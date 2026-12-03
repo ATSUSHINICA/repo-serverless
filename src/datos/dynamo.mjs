@@ -7,3 +7,8 @@ export const db = DynamoDBDocumentClient.from(new DynamoDBClient({}), {
 export const TABLA_EVENTOS_FCI = process.env.FCI_TABLA_EVENTOS;
 export const TABLA_INSCRIPCIONES_FCI = process.env.FCI_TABLA_INSCRIPCIONES;
 export const TABLA_USUARIOS_FCI = process.env.FCI_TABLA_USUARIOS;
+export const TABLA_DOCUMENTOS_FCI = process.env.FCI_TABLA_DOCUMENTOS;
+export const TABLA_INCIDENCIAS_FCI = process.env.FCI_TABLA_INCIDENCIAS;
+export const TABLA_MEDIDA_FCI = process.env.FCI_TABLA_MEDIDA;
+
+

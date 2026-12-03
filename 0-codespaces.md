@@ -148,7 +148,7 @@ En la misma terminal, indica qué perfil, región y equipo vas a usar. Sustituye
 ```bash
 export AWS_PROFILE=default
 export AWS_REGION=us-east-1
-export FCI_EQUIPO=equipo01
+export TALLER_EQUIPO=examen-ch31-20261203
 
 aws sts get-caller-identity --profile "$AWS_PROFILE" --region "$AWS_REGION"
 ```
